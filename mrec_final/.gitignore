@@ -1,0 +1,27 @@
+# Patient-level and derived datasets
+*.csv
+*.tsv
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.joblib
+
+# Trained models and generated artifacts
+*.model
+*.h5
+*.onnx
+outputs/
+data/
+
+# Notebook and Python caches
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+
+# Local environments and secrets
+.env
+.env.*
+.venv/
+venv/
+
