@@ -8,7 +8,6 @@ using longitudinal ICD-10 trajectories.
 
 - `mrec2.ipynb`: cohort construction, outcome definitions, and ECI feature engineering.
 - `mrec3.ipynb`: model training, validation, feature importance, and clinical-utility analysis.
-- `謝維家論文.pdf`: final master's thesis (Traditional Chinese).
 
 ## Data availability
 
