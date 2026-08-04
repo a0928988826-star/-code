@@ -1,30 +1,28 @@
-# mrec_final
+# Cardiovascular and Cerebrovascular Risk Prediction Using EHR Data
 
-This directory contains the reproducible analysis notebooks and final thesis for a
-machine-learning study of incident cardiovascular and cerebrovascular diagnoses/events
-using longitudinal ICD-10 trajectories.
+This repository contains Python notebooks for a machine-learning study using longitudinal ICD-10 trajectories and structured electronic health record features to predict newly observed cardiovascular and cerebrovascular diagnoses/events.
 
-## Contents
+## Notebooks
 
-- `mrec2.ipynb`: cohort construction, outcome definitions, and ECI feature engineering.
-- `mrec3.ipynb`: model training, validation, feature importance, and clinical-utility analysis.
+- `01_cohort_and_feature_engineering.ipynb`: Cohort construction, outcome definitions, preprocessing, and feature engineering.
+- `02_model_training_and_evaluation.ipynb`: Model training, cross-validation, performance evaluation, feature importance, and clinical utility analysis.
+
+## Methods
+
+The study compares Logistic Regression, Random Forest, AdaBoost, and XGBoost using stratified cross-validation.
+
+Evaluation metrics include ROC AUC, AUPRC, sensitivity, specificity, positive predictive value, and number needed to screen.
 
 ## Data availability
 
-The study uses electronic health record data governed by hospital privacy and data-use
-requirements. Raw data, processed patient-level data, identifiers, and trained models are
-**not included** in this repository.
+Raw and processed patient-level data are not included because the study uses electronic health record data subject to hospital privacy and data-use requirements.
 
-To run the notebooks, authorized researchers must provide the required source files in
-their own approved environment and update the local/Google Drive paths in the notebooks.
+Authorized users must provide the required source files in an approved environment and update the file paths in the notebooks.
 
-## Privacy preparation
+## Privacy
 
-Before publication, notebook outputs, execution counters, and Colab user metadata were
-removed. The notebooks retain analysis code and explanatory Markdown only.
+Public notebook copies should contain code and explanatory Markdown only. Patient identifiers, data previews, notebook outputs, credentials, and sensitive file paths must not be included.
 
-## Important limitation
+## Limitations
 
-The models are intended for research into risk stratification and follow-up prioritization.
-They are not standalone diagnostic tools and have not been externally validated.
-
+The models are intended for research on risk stratification and follow-up prioritization. They are not standalone diagnostic tools and have not been externally validated.
